@@ -9,12 +9,13 @@
 
 ### Hi, I'm Geo 👋
 
-IT generalist who likes taking things apart to see how they work: scripts, logs, LEDs and whatever's on the bench this week.
+IT generalist who likes taking things apart to see how they work: scripts, logs, LEDs, FPV and whatever's on the bench this week.
 
 - 🔧 **Scripting & automation:** small tools that make the day-to-day easier
 - 🔎 **Log analysis & troubleshooting:** digging through logs until they talk
 - 💡 **Hardware tinkering:** addressable LEDs on ESP32/ESP8266 with [WLED](https://github.com/geo502/WLED)
 - 🛡️ **OSINT & security:** keeping good [reading lists](https://github.com/geo502/awesome-osint) close by
+- **FPV pilot:** OG FPV pilot, have been building and flying fpv drones since 2014
 
 ### Toolbox
 
